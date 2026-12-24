@@ -1,0 +1,19 @@
+Count On Being Busted: outside work used
+A work of fiction. Not made, endorsed or approved by any police department, sheriff's office or government shown. Patrol car designs are original; no real badge, seal or livery is copied.
+
+MAP
+Roads, water, land use and place names: (c) OpenStreetMap contributors, Open Database License (https://www.openstreetmap.org/copyright), by way of Overture Maps Foundation, release 2026-12-16. Lane counts and speed limits: OpenStreetMap.
+Buildings: Overture Maps Foundation (OpenStreetMap contributors, Microsoft building footprints and others), Open Database License.
+The map files in assets/cobb are a database made from the above and are shared under the same licence, ODbL 1.0 (https://opendatacommons.org/licenses/odbl/1-0/).
+City limits: Overture Maps Foundation. Police stations: Cobb County public GIS layers and each department's own address.
+Ground height: Terrain Tiles on AWS (USGS 3DEP and others). Tree cover: (c) ESA WorldCover project 2021, contains modified Copernicus Sentinel data, CC BY 4.0.
+
+CARS, PEOPLE, SOUND
+Your car: "Car Concept" by Eric Chadwick, (c) 2024 Darmstadt Graphics Group GmbH, CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/), from KhronosGroup/glTF-Sample-Assets. Changed: logos and licence plate removed, simplified, repainted, made to dent.
+Traffic and patrol cars: original, from Corner Store Dash. People: made with MakeHuman, CC0.
+Engine loops: "Generic V8 Engine Sound" by DerMeehdrescher, CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/), from OpenGameArt. Changed: mono, looped. The changed loops are shared under the same licence.
+Tyre squeal: BigSoundBank (Joseph Sardin), CC0. Crash sounds: rubberduck, OpenGameArt, CC0.
+
+EVERYTHING ELSE
+Sky, asphalt, grass, rock and gravel scans: Poly Haven, CC0.
+Trees: made with ez-tree by Dan Greenheck, MIT. Engine: three.js, MIT. Unpacking: fflate, MIT. Font: Archivo, SIL OFL 1.1.
