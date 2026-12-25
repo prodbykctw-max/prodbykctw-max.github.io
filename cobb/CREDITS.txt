@@ -15,5 +15,5 @@ Engine loops: "Generic V8 Engine Sound" by DerMeehdrescher, CC BY-SA 4.0 (https:
 Tyre squeal: BigSoundBank (Joseph Sardin), CC0. Crash sounds: rubberduck, OpenGameArt, CC0.
 
 EVERYTHING ELSE
-Sky, asphalt, grass, rock and gravel scans: Poly Haven, CC0.
+Sky, asphalt, grass, rock and gravel scans, and the sky, pines and grass in the loading picture: Poly Haven, CC0. Lettering on the brick welcome sign: TeX Gyre Bonum, GUST Font License.
 Trees: made with ez-tree by Dan Greenheck, MIT. Engine: three.js, MIT. Unpacking: fflate, MIT. Font: Archivo, SIL OFL 1.1.
