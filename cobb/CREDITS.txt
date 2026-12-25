@@ -10,7 +10,7 @@ Ground height: Terrain Tiles on AWS (USGS 3DEP and others). Tree cover: (c) ESA 
 
 CARS, PEOPLE, SOUND
 Your car: "Car Concept" by Eric Chadwick, (c) 2024 Darmstadt Graphics Group GmbH, CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/), from KhronosGroup/glTF-Sample-Assets. Changed: logos and licence plate removed, simplified, repainted, made to dent, wheels straightened, tyre tread and a new underside added.
-Traffic and patrol cars: original, from Corner Store Dash. People: made with MakeHuman, CC0.
+Traffic and patrol cars: original, built to published measurements (tools/cars). People: made with MakeHuman, CC0.
 Engine loops: "Generic V8 Engine Sound" by DerMeehdrescher, CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/), from OpenGameArt. Changed: mono, looped. The changed loops are shared under the same licence.
 Tyre squeal: BigSoundBank (Joseph Sardin), CC0. Crash sounds: rubberduck, OpenGameArt, CC0.
 
