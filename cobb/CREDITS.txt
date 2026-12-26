@@ -12,7 +12,7 @@ CARS, PEOPLE, SOUND
 Your car: "Car Concept" by Eric Chadwick, (c) 2024 Darmstadt Graphics Group GmbH, CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/), from KhronosGroup/glTF-Sample-Assets. Changed: logos and license plate removed, simplified, repainted, made to dent, wheels straightened, tire tread and a new underside added.
 Traffic and patrol cars: original, built to published measurements (tools/cars). People: made with MakeHuman, CC0.
 Engine loops: "Generic V8 Engine Sound" by DerMeehdrescher, CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/), from OpenGameArt. Changed: mono, looped. The changed loops are shared under the same license.
-Tyre squeal: BigSoundBank (Joseph Sardin), CC0. Crash sounds: rubberduck, OpenGameArt, CC0.
+Tire squeal: BigSoundBank (Joseph Sardin), CC0. Crash sounds: rubberduck, OpenGameArt, CC0.
 
 EVERYTHING ELSE
 Sky, asphalt, grass, rock and gravel scans, and the skies, pines, grass, brick, stone and planks in the loading pictures: Poly Haven, CC0. Lettering on the brick welcome sign: TeX Gyre Bonum, GUST Font License.
