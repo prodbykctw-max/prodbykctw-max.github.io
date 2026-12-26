@@ -9,7 +9,7 @@ City limits: Overture Maps Foundation. Police stations: Cobb County public GIS l
 Ground height: Terrain Tiles on AWS (USGS 3DEP and others). Tree cover: (c) ESA WorldCover project 2021, contains modified Copernicus Sentinel data, CC BY 4.0.
 
 CARS, PEOPLE, SOUND
-Your car: "Car Concept" by Eric Chadwick, (c) 2024 Darmstadt Graphics Group GmbH, CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/), from KhronosGroup/glTF-Sample-Assets. Changed: logos and license plate removed, simplified, repainted, made to dent, wheels straightened, tyre tread and a new underside added.
+Your car: "Car Concept" by Eric Chadwick, (c) 2024 Darmstadt Graphics Group GmbH, CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/), from KhronosGroup/glTF-Sample-Assets. Changed: logos and license plate removed, simplified, repainted, made to dent, wheels straightened, tire tread and a new underside added.
 Traffic and patrol cars: original, built to published measurements (tools/cars). People: made with MakeHuman, CC0.
 Engine loops: "Generic V8 Engine Sound" by DerMeehdrescher, CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/), from OpenGameArt. Changed: mono, looped. The changed loops are shared under the same license.
 Tyre squeal: BigSoundBank (Joseph Sardin), CC0. Crash sounds: rubberduck, OpenGameArt, CC0.
