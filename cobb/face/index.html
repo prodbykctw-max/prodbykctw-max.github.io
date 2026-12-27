@@ -1,0 +1,89 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=1,user-scalable=no,viewport-fit=cover"><meta name="robots" content="noindex"><link rel="icon" href="data:,"><meta name="theme-color" content="#0b5b3b">
+<title>Your face in Count On Being Busted</title>
+<meta property="og:title" content="Put yourself in Count On Being Busted"><meta property="og:image" content="https://prodbykctw-max.github.io/cobb/assets/share.jpg">
+<style>
+@font-face{font-family:Arc;src:url(../assets/font.woff2);font-weight:100 900;font-stretch:62% 125%;font-display:swap}
+:root{--green:#0b5b3b;--white:#f3f1e6;--yellow:#fdc417;--ink:#1a1b1c;--red:#c4301c;--t:env(safe-area-inset-top,0px);--b:env(safe-area-inset-bottom,0px)}
+*{box-sizing:border-box;margin:0;-webkit-tap-highlight-color:transparent}
+html,body{height:100%;overflow:hidden;background:#20262a;color:var(--white);font:500 18px/1.42 Arc,Helvetica,Arial,sans-serif;touch-action:manipulation;-webkit-user-select:none;user-select:none;-webkit-text-size-adjust:100%}
+.s{position:fixed;inset:0;display:none;flex-direction:column}.s.on{display:flex}
+#a,#r{overflow:auto;padding:calc(26px + var(--t)) 22px calc(24px + var(--b));touch-action:pan-y}
+.sign{background:var(--green);border:3px solid var(--white);border-radius:11px;padding:15px 18px 16px;box-shadow:0 0 0 4px var(--green)}
+h1{font-size:33px;line-height:1.08;font-weight:800;font-stretch:88%}h2{font-size:25px;line-height:1.12;font-weight:750;font-stretch:90%}
+#a p{margin-top:20px}#a ul{list-style:none;padding:0;margin:20px 0 26px}#a li{padding:9px 0 10px;border-bottom:1px solid #46505600;box-shadow:0 1px 0 #3d474d}
+button{font:inherit;color:inherit;border:0;background:none;cursor:pointer;touch-action:manipulation}
+.b{display:block;width:100%;background:var(--yellow);color:var(--ink);font-size:23px;font-weight:800;font-stretch:90%;padding:17px 14px 16px;border-radius:9px 11px 10px 12px;box-shadow:0 5px 0 #a97e06;transform:rotate(.3deg)}.b:active{transform:rotate(.3deg) translateY(3px);box-shadow:0 2px 0 #a97e06}.b:disabled{opacity:.55}
+.q{display:block;margin:20px auto 0;padding:10px 16px;text-decoration:underline;text-underline-offset:4px;color:#cfd3cd}
+.n{color:#b9c0bd;font-size:16px;margin-top:18px}
+#c{background:#000}#v{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;transform:scaleX(-1)}
+#top{position:relative;margin:calc(12px + var(--t)) 14px 0}#top .sign{display:flex;gap:14px;align-items:center;padding:11px 14px 11px 11px;min-height:112px}#top img{width:72px;height:92px;object-fit:cover;border-radius:6px;flex:none}#top small{display:block;font-size:15px;font-weight:600;color:#cfe3d6;margin-bottom:2px}
+#ring{position:absolute;inset:0;border:9px solid var(--yellow);opacity:0;transition:opacity .25s}#ring.on{opacity:.95}#ring.ok{border-color:#38b26f}
+#say{position:absolute;left:0;right:0;bottom:calc(128px + var(--b));text-align:center;padding:0 24px;font-size:23px;font-weight:750;text-shadow:0 1px 3px #000,0 0 14px #000}
+#num{position:absolute;inset:0;display:grid;place-items:center;font-size:190px;font-weight:800;text-shadow:0 3px 22px #000a;pointer-events:none}
+#bot{position:absolute;left:0;right:0;bottom:calc(20px + var(--b));display:grid;grid-template-columns:1fr 86px 1fr;align-items:center;padding:0 20px}#bot button{padding:14px 10px;font-weight:650;text-shadow:0 1px 4px #000}#snap{width:82px;height:82px;border-radius:50%;background:var(--white);box-shadow:0 0 0 5px #0007,0 0 0 8px var(--white);padding:0}#snap:active{background:#d8d5c6}
+#g{display:grid;grid-template-columns:repeat(3,1fr);gap:9px;margin:20px 0 24px}#g button{display:flex;flex-direction:column;justify-content:flex-start;position:relative;padding:0;text-align:left;font-size:14px;line-height:1.2}#g img,#g i{display:block;width:100%;aspect-ratio:3/4;object-fit:cover;border-radius:7px;background:#364046;margin-bottom:5px}#g i{display:grid;place-items:center;font-style:normal;color:#b9c0bd;border:2px dashed #66727a}
+#m{color:#ffd9d2;font-weight:650;margin-top:16px}
+@media(orientation:landscape) and (max-height:520px){#top{max-width:52vw}#say{bottom:18px;right:120px}#bot{left:auto;width:110px;top:0;bottom:0;grid-template-columns:1fr;align-content:center;gap:14px;justify-items:center}}
+</style></head><body>
+<main class="s on" id="a"><div class="sign"><h1>Put yourself in the game</h1></div>
+<p>Eleven pictures, about two minutes. The phone tells you what to do and takes each picture by itself.</p>
+<ul><li>Stand facing a window or a bright light, with a plain wall behind you.</li><li>No hat, no glasses, no filters.</li><li>Turn your sound up. For the side and back pictures you won't see the screen.</li></ul>
+<button class="b" id="go">Start</button><button class="q" id="keep" hidden>Keep going with the pictures I have</button><p id="m" role="alert"></p>
+<p class="n">Your pictures stay on this phone. Nothing is sent anywhere until you share it yourself.</p></main>
+<section class="s" id="c"><video id="v" playsinline muted autoplay></video><div id="ring"></div><div id="top"><div class="sign"><img id="ex" alt=""><div><small id="st"></small><h2 id="ti"></h2></div></div></div><div id="num"></div><div id="say" role="status" aria-live="polite"></div><div id="bot"><button id="bk">Back</button><button id="snap" aria-label="Take the picture now"></button><button id="sk">Skip</button></div></section>
+<main class="s" id="r"><div class="sign"><h1 id="rt">That's all of them</h1></div><p style="margin-top:18px">Tap any picture to take it again.</p><div id="g"></div><button class="b" id="sh">Save the pictures</button><p class="n" id="sn">Choose Save Images and they go to your Photos.</p><button class="q" id="ov">Start over</button></main>
+<script type="module">
+const $=(i)=>document.getElementById(i),wait=(t)=>new Promise((r)=>setTimeout(r,t)),D=180/Math.PI,QA=location.search.includes('qa');
+/* turn: how far the head is turned toward the person's own left, in degrees. tip: how far the chin is up */
+const S=[
+{k:'front',t:'Look straight at the phone',v:'Look straight at the phone. Relax your face, mouth closed.',ok:(y,p)=>Math.abs(y)<9&&p>-9&&p<13},
+{k:'lq',t:'Turn a little to your left',v:'Turn your head a little to your left.',ok:(y,p)=>y>22&&y<46,near:(y)=>y<=22?'A little more':'Not that far'},
+{k:'ls',t:'Keep turning, all the way to your left',v:'Keep turning to your left, until you are looking at the wall.',side:1},
+{k:'rq',t:'Now a little to your right',v:'Now come back, and turn a little to your right.',ok:(y,p)=>y<-22&&y>-46,near:(y)=>y>=-22?'A little more':'Not that far'},
+{k:'rs',t:'Keep turning, all the way to your right',v:'Keep turning to your right, until you are looking at the wall.',side:-1},
+{k:'up',t:'Face the phone and lift your chin up',v:'Come back to the middle. Now lift your chin up high.',ok:(y,p)=>Math.abs(y)<16&&p>20,near:()=>'Higher'},
+{k:'down',t:'Put your chin down on your chest',v:'Now put your chin down on your chest, so the top of your head shows.',ok:(y,p)=>Math.abs(y)<18&&p<-17,near:()=>'Lower',lost:2600},
+{k:'back',t:'Back of your head',v:'Now the back of your head. Hold the phone behind you, or lean it on something and turn around. You have eight seconds.',n:8},
+{k:'bf',t:'Whole body, from the front',v:'Lean the phone on something and step back until your whole body fits, head to feet. Arms a little away from your sides. You have twelve seconds.',n:12},
+{k:'bs',t:'Whole body, turned to your left',v:'Good. Now turn your whole body to your left.',n:6},
+{k:'bb',t:'Whole body, from the back',v:'Last one. Turn so your back is to the phone.',n:6}];
+let L=null,Lf=false,st=null,i=0,run=0,only=false,ac=null,wl=null;const shots={},v=$('v');
+/* the tracker loads while you read; if it can't, every picture runs on a countdown */
+const ready=import('./t/vision_bundle.mjs').then(async(M)=>{L=await M.FaceLandmarker.createFromOptions({wasmLoaderPath:new URL('./t/vision_wasm_internal.js',location).href,wasmBinaryPath:new URL('./t/vision_wasm_internal.wasm',location).href},{baseOptions:{modelAssetPath:new URL('./t/face.task',location).href,delegate:'CPU'},runningMode:'VIDEO',numFaces:1,outputFacialTransformationMatrixes:true})}).catch((e)=>{Lf=true;if(QA)console.log('tracker',e)});
+const db=new Promise((ok)=>{try{const q=indexedDB.open('cobb-face',1);q.onupgradeneeded=()=>q.result.createObjectStore('p');q.onsuccess=()=>ok(q.result);q.onerror=()=>ok(null)}catch{ok(null)}});
+const keep=async(k,b)=>{const d=await db;try{const s=d&&d.transaction('p','readwrite').objectStore('p');if(s)b?s.put(b,k):s.clear()}catch{}};
+(async()=>{const d=await db;if(!d)return;for(const s of S){const b=await new Promise((r)=>{const q=d.transaction('p').objectStore('p').get(s.k);q.onsuccess=()=>r(q.result);q.onerror=()=>r()});if(b)put(s.k,b)}if(Object.keys(shots).length)$('keep').hidden=false})();
+function put(k,b){if(shots[k])URL.revokeObjectURL(shots[k].u);shots[k]={b,u:URL.createObjectURL(b)}}
+const show=(x)=>['a','c','r'].forEach((n)=>$(n).classList.toggle('on',n===x));
+function talk(t){return new Promise((ok)=>{let d=0;const f=()=>{if(!d){d=1;ok()}};setTimeout(f,900+t.length*78);try{speechSynthesis.cancel();const u=new SpeechSynthesisUtterance(t);u.lang='en-US';u.rate=1.02;u.onend=f;speechSynthesis.speak(u)}catch{}if(QA)f()})}
+function click(){try{const t=ac.currentTime,n=ac.createBufferSource(),b=ac.createBuffer(1,2600,ac.sampleRate),a=b.getChannelData(0);for(let q=0;q<a.length;q++)a[q]=(Math.random()*2-1)*Math.exp(-q/260)*(q<1300?1:.7*Math.exp(-(q-1300)/200)*3);n.buffer=b;const g=ac.createGain();g.gain.value=.5;n.connect(g).connect(ac.destination);n.start(t)}catch{}}
+const sm=document.createElement('canvas'),sc=sm.getContext('2d',{willReadFrequently:true}),A=document.createElement('canvas'),B=document.createElement('canvas'),tiny=document.createElement('canvas');tiny.width=tiny.height=160;const tc=tiny.getContext('2d',{willReadFrequently:true});let last=0;
+function look(){if(!L||v.readyState<2)return null;const w=480,h=Math.round(480*v.videoHeight/v.videoWidth);if(sm.width!==w||sm.height!==h){sm.width=w;sm.height=h}sc.drawImage(v,0,0,w,h);last=Math.max(last+1,performance.now()|0);let r;try{r=L.detectForVideo(sm,last)}catch(e){return null}if(!r.faceLandmarks.length)return{face:false,light:light(w*.3,h*.25,w*.4,h*.4)};const d=r.facialTransformationMatrixes[0].data,y=Math.atan2(d[8],d[10])*D,p=Math.atan2(d[9],Math.hypot(d[8],d[10]))*D;let x0=1,x1=0,y0=1,y1=0;for(const q of r.faceLandmarks[0]){x0=Math.min(x0,q.x);x1=Math.max(x1,q.x);y0=Math.min(y0,q.y);y1=Math.max(y1,q.y)}return{face:true,y,p,big:y1-y0,cx:(x0+x1)/2,cy:(y0+y1)/2,light:light(x0*w,y0*h,(x1-x0)*w,(y1-y0)*h)}}
+function light(x,y,w,h){const d=sc.getImageData(Math.max(0,x|0),Math.max(0,y|0),Math.max(8,w|0),Math.max(8,h|0)).data;let s=0,n=0;for(let q=0;q<d.length;q+=64){s+=d[q]*.3+d[q+1]*.6+d[q+2]*.1;n++}return s/n}
+function sharp(c){tc.drawImage(c,c.width*.25,c.height*.2,c.width*.5,c.width*.5,0,0,160,160);const d=tc.getImageData(0,0,160,160).data;let s=0;for(let y=1;y<159;y+=2)for(let x=1;x<159;x+=2){const o=(y*160+x)*4+1,q=4*d[o]-d[o-4]-d[o+4]-d[o-640]-d[o+640];s+=q*q}return s}
+async function take(k,ms=650){let best=-1,cur=A,top=B;const t=performance.now();for(;;){cur.width=v.videoWidth;cur.height=v.videoHeight;cur.getContext('2d').drawImage(v,0,0);const s=sharp(cur);if(s>best){best=s;[cur,top]=[top,cur]}if(performance.now()-t>ms)break;await wait(70)}click();const b=await new Promise((r)=>top.toBlob(r,'image/jpeg',.94));put(k,b);keep(k,b);return b}
+const say=(t)=>{if($('say').textContent!==t)$('say').textContent=t},ring=(a,b)=>{$('ring').className=(a?'on ':'')+(b?'ok':'')};
+async function count(n,me){for(let q=n;q>0;q--){if(me!==run)return false;$('num').textContent=q<=5?q:'';say(q>5?'Get in place: '+q:'');if(q<=3)talk(String(q));await wait(QA?120:1000)}$('num').textContent='';return me===run}
+async function step(){const me=++run,s=S[i];$('ex').src='p/'+s.k+'.webp';$('st').textContent='Picture '+(i+1)+' of '+S.length;$('ti').textContent=s.t;$('num').textContent='';ring(0);say('');const spoke=talk(s.v);await wait(QA?60:500);
+  if(s.n){await spoke;if(me!==run)return;if(!await count(s.n,me))return;ring(1,1);say('Hold it');await take(s.k,900);if(me===run)done(me);return}
+  if(!L&&!Lf){say('One second, getting ready');await Promise.race([ready,wait(25000)])}if(me!==run)return;say('');
+  if(!L){await spoke;if(!await count(s.side?5:4,me))return;ring(1,1);await take(s.k);if(me===run)done(me);return}
+  let tries=0,good=0,seen=0,far=0,nag=performance.now(),t0=nag;for(;;){if(me!==run)return;const r=look(),now=performance.now();if(r&&r.light<46&&now-t0>1500){say('Too dark. Face a light.');ring(1);good=0}
+    else if(s.side){if(r&&r.face){const y=r.y*s.side;seen=now;far=Math.max(far*.9,y);say(y<30?'Turn more':'Keep going')}if(far>44&&(!r?.face||far>56)){ring(1);say('Hold it right there');await talk('A little more. Hold it right there.');await wait(QA?50:350);if(me!==run)return;ring(1,1);await take(s.k,1000);if(me===run)done(me);return}}
+    else if(r&&r.face){seen=now;const d=r.big<(s.k==='up'||s.k==='down'?.13:.2)?'Bring the phone closer':r.big>.80?'Move the phone back a little':Math.abs(r.cx-.5)>.24?'Get your face in the middle':s.ok(r.y,r.p)?'':(s.near?.(r.y,r.p)||'Face the phone');if(d){good=0;ring(0);say(d)}else{ring(1);say('Hold still');good||=now;if(now-good>(QA?200:650)){ring(1,1);await take(s.k);if(me!==run)return;const z=look();if(tries++<3&&!(z?.face&&s.ok(z.y,z.p))&&!(s.lost&&!z?.face)){good=0;ring(0);say('Once more, hold it');continue}done(me);return}}}
+    else if(s.lost&&seen&&now-seen>700){ring(1);say('Hold still');await wait(500);if(me!==run)return;ring(1,1);await take(s.k);if(me===run)done(me);return}else{good=0;ring(0);say(now-t0>1200?"I can't see your face":'')}
+    if(now-nag>9000){nag=now;talk($('say').textContent==='Hold still'?'Hold still.':(s.side?'Turn more.':$('say').textContent||s.t))}await wait(55)}}
+async function done(me){say('Got it');talk('Got it.');await wait(QA?60:850);if(me!==run)return;if(only||i===S.length-1){only=false;return review()}i++;step()}
+function stop(){run++;st?.getTracks().forEach((t)=>t.stop());st=null;try{speechSynthesis.cancel()}catch{}wl?.release?.().catch(()=>0);wl=null}
+async function start(at=0,one=false){$('m').textContent='';try{ac||=new(window.AudioContext||window.webkitAudioContext)();ac.resume();speechSynthesis.speak(new SpeechSynthesisUtterance(' '))}catch{}
+  try{if(!navigator.mediaDevices?.getUserMedia)throw{name:'none'};st=await navigator.mediaDevices.getUserMedia({audio:false,video:{facingMode:'user',width:{ideal:1920},height:{ideal:1440}}})}catch(e){show('a');$('m').textContent=e.name==='NotAllowedError'?'The camera is blocked. On iPhone: Settings, Apps, Safari, Camera, choose Allow. Then come back and tap Start.':e.name==='none'?'This browser can\'t use the camera. Open the link in Safari or Chrome.':'The camera didn\'t open. Close other apps that use it, then tap Start again.';return}
+  v.srcObject=st;await v.play().catch(()=>0);try{wl=await navigator.wakeLock?.request('screen')}catch{}i=at;only=one;show('c');step()}
+function review(){stop();const n=S.filter((s)=>shots[s.k]).length;$('rt').textContent=n===S.length?"That's all of them":n+' of '+S.length+' pictures';$('g').replaceChildren(...S.map((s,q)=>{const b=document.createElement('button'),o=shots[s.k],e=document.createElement(o?'img':'i');if(o){e.src=o.u;e.alt=''}else e.textContent='Take it';b.append(e,document.createTextNode(s.t));b.onclick=()=>start(q,true);return b}));$('sh').disabled=!n;show('r')}
+$('go').onclick=async()=>{for(const k in shots)delete shots[k];await keep();start()};$('keep').onclick=()=>review();$('ov').onclick=()=>{show('a')};
+$('snap').onclick=async()=>{const me=++run,s=S[i];$('num').textContent='';ring(1,1);await take(s.k,250);if(me===run)done(me)};$('sk').onclick=()=>{run++;if(only||i===S.length-1){only=false;review()}else{i++;step()}};$('bk').onclick=()=>{run++;if(only){only=false;review()}else if(i>0){i--;step()}else{stop();show('a')}};
+$('sh').onclick=async()=>{const F=S.map((s,q)=>shots[s.k]&&new File([shots[s.k].b],String(q+1).padStart(2,'0')+'-'+s.k+'.jpg',{type:'image/jpeg'})).filter(Boolean);if(navigator.canShare?.({files:F})){try{await navigator.share({files:F});$('sn').textContent='If you chose Save Images, they are in your Photos now.'}catch(e){if(e.name!=='AbortError')one(F)}}else one(F)};
+function one(F){F.forEach((f,q)=>setTimeout(()=>{const a=document.createElement('a');a.href=URL.createObjectURL(f);a.download=f.name;a.click()},q*350));$('sn').textContent='They are in your downloads.'}
+document.addEventListener('visibilitychange',()=>{if(document.hidden&&st){stop();show('r');review()}});document.addEventListener('gesturestart',(e)=>e.preventDefault());
+if(QA)window.__f={S,shots,look,get i(){return i},get L(){return L}};
+</script></body></html>
