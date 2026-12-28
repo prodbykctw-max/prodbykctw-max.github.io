@@ -1,0 +1,1 @@
+{"name":"Chimewild","short_name":"Chimewild","description":"Wander a wild valley, learn the songs of its creatures and bring the band back together.","start_url":"./","scope":"./","display":"fullscreen","display_override":["fullscreen","standalone"],"background_color":"#17110f","theme_color":"#1f8f9e","icons":[{"src":"icon.png","sizes":"180x180","type":"image/png"}]}
