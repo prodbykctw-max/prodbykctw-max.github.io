@@ -5,6 +5,7 @@ MAP
 Roads, water, land use and place names: (c) OpenStreetMap contributors, Open Database License (https://www.openstreetmap.org/copyright), by way of Overture Maps Foundation, release 2026-12-16. Lane counts and speed limits: OpenStreetMap.
 Buildings: Overture Maps Foundation (OpenStreetMap contributors, Microsoft building footprints and others), Open Database License.
 The map files in assets/cobb are a database made from the above and are shared under the same license, ODbL 1.0 (https://opendatacommons.org/licenses/odbl/1-0/).
+Bus routes, stops and hours: CobbLinc (Cobb County, Georgia) and MARTA, from each agency's published GTFS schedule data. Changed: matched to the game's roads and cut down. The game is not made or endorsed by either agency; no logo of theirs is used.
 City limits: Overture Maps Foundation. Police stations: Cobb County public GIS layers and each department's own address.
 Ground height: Terrain Tiles on AWS (USGS 3DEP and others). Tree cover: (c) ESA WorldCover project 2021, contains modified Copernicus Sentinel data, CC BY 4.0.
 
